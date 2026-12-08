@@ -38,9 +38,9 @@ O programa permite cadastrar e gerenciar informações de alunos e professores, 
 
 O diagrama abaixo representa a estrutura do sistema e o relacionamento entre as classes `Data`, `Pessoa`, `Aluno` e `Professor`.
 
-![Diagrama de Classes](diagrama-de-classes/diagrama.png)
+![Diagrama de Classes](Diagrama%20de%20Classes/diagrama.png)
 
-[Visualizar ou baixar o diagrama em PDF](diagrama-de-classes/diagrama.pdf)
+[Visualizar ou baixar o diagrama em PDF](Diagrama%20de%20Classes/diagrama.pdf)
 
 ## Tecnologias utilizadas
 
