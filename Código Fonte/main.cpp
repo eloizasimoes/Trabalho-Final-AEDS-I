@@ -2,6 +2,8 @@
  * Trabalho Pratico Final - Algoritmos e Estruturas de Dados I
  * Cadastro de pessoas (Professores e Alunos) em C++ orientado a objetos.
  *
+ * Aluno: Eloiza Simões
+ *
  * Conceitos aplicados:
  *  - Abstracao e encapsulamento: classes Data e Pessoa
  *  - Generalizacao (heranca): Aluno e Professor derivam de Pessoa
