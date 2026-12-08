@@ -51,6 +51,6 @@ Aplicar na prática os conceitos estudados em AEDS I, desenvolvendo um sistema e
 
 ## Autoria
 
-**Eloiza Simões**
+**- Eloiza Simões**
 
 Trabalho prático desenvolvido para a disciplina de Algoritmos e Estruturas de Dados I.
