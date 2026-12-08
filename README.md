@@ -34,6 +34,14 @@ O programa permite cadastrar e gerenciar informações de alunos e professores, 
 - **Aluno:** classe derivada de `Pessoa`, com informações específicas do aluno, como matrícula.
 - **Professor:** classe derivada de `Pessoa`, com informações específicas do professor, como titulação.
 
+## Diagrama de Classes
+
+O diagrama abaixo representa a estrutura do sistema e o relacionamento entre as classes `Data`, `Pessoa`, `Aluno` e `Professor`.
+
+![Diagrama de Classes](diagrama-de-classes/diagrama.png)
+
+[Visualizar ou baixar o diagrama em PDF](diagrama-de-classes/diagrama.pdf)
+
 ## Tecnologias utilizadas
 
 - C++
@@ -53,4 +61,4 @@ Aplicar na prática os conceitos estudados em AEDS I, desenvolvendo um sistema e
 
 **- Eloiza Simões**
 
-Trabalho prático desenvolvido para a disciplina de Algoritmos e Estruturas de Dados I.
+Trabalho prático desenvolvido para a disciplina de Algoritmos e Estruturas de Dados I (AEDS I).
