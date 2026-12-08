@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1796769113 source:c:\users\yago\desktop\trabalho final aeds 1\trabalhofinalaedsi\main.cpp
+	<iostream>
+	<string>
+	<fstream>
+	<new>
+	<stdexcept>
+	<cstdlib>
+
